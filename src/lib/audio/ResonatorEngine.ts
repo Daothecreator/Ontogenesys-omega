@@ -1,5 +1,7 @@
 import { Preset } from '../../types';
 import { clamp } from '../utils';
+import type { Preset } from '@/types';
+import { clamp } from '@/lib/utils';
 
 export interface RenderResult {
   leftChannel: Float32Array;

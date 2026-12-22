@@ -1,4 +1,5 @@
 import { Preset } from '../../types';
+import type { Preset } from '@/types';
 
 export type HarmonicPoint = {
   freq: number;
