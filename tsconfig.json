@@ -27,6 +27,8 @@
     "allowImportingTsExtensions": true,
     "noEmit": true
   },
+  "include": ["src/**/*", "vite.config.ts", "capacitor.config.ts"],
+  "exclude": ["node_modules", "android", "dist"]
   "include": [
     "App.tsx",
     "index.tsx",

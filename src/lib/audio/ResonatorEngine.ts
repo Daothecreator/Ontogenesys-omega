@@ -1,3 +1,5 @@
+import { Preset } from '../../types';
+import { clamp } from '../utils';
 import type { Preset } from '@/types';
 import { clamp } from '@/lib/utils';
 
